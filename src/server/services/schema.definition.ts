@@ -50,7 +50,7 @@ export class GetSchemaDefinitionService extends BaseService {
           }
           paths[api.path][api.method.toLowerCase()] = {
             security: api.authorization && [{ tokenAuth: [] }],
-            tags: [api.source.name],
+            tags: [api.source.type],
             responses: {
               200: {
                 description: 'Default Response',
