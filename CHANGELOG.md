@@ -1,5 +1,12 @@
 # Changelog
 
+# [3.14.0](https://github.com/RoxaVN/plugin-openapi/compare/v3.13.0...v3.14.0) (2026-12-30)
+
+
+### Bug Fixes
+
+* update API response tags to use source type instead of name ([2bcc368](https://github.com/RoxaVN/plugin-openapi/commit/2bcc36863a1b6b28bed3fe9f20a7081b23a9f8e5))
+
 # [3.13.0](https://github.com/RoxaVN/plugin-openapi/compare/v3.12.0...v3.13.0) (2026-11-13)
 
 
